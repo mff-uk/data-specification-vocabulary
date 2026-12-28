@@ -10,26 +10,28 @@
 @prefix requirement: <https://w3id.org/dsv/requirement-level#>.
 @prefix role: <https://w3id.org/dsv/class-role#>.
 @prefix prof: <http://www.w3.org/ns/dx/prof/>.
+@prefix dsv-cv: <https://w3id.org/dsv/cv#>.
 @prefix dcat: <http://www.w3.org/ns/dcat#>.
 @prefix sh: <http://www.w3.org/ns/shacl#>.
 
 
-<https://w3id.org/dsv-dap/cv#> a prof:Profile, dsv:ApplicationProfile.
+<https://w3id.org/dsv-dap/cv#> a prof:Profile, dsv:ApplicationProfile;
+    dsv:controlledVocabularies <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0>.
 :Assignment dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:reusesPropertyValue [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#Assignment>
+  dsv:reusedFromResource dsv-cv:Assignment
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#Assignment>
+  dsv:reusedFromResource dsv-cv:Assignment
 ];
     a dsv:ClassProfile;
-    dsv:class <https://w3id.org/dsv/cv#Assignment>;
+    dsv:class dsv-cv:Assignment;
     dsv:classRole role:main.
 :ClassProfile dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
@@ -78,10 +80,10 @@
     dsv:class skos:Concept;
     dsv:classRole role:main.
 
-<https://w3id.org/dsv-dap/cv#Concept/controlled-vocabulary-assignment/vocabulary/https%3A%2F%2Fw3id.org%2Fdsv-dap%2Fcv%2Fcontrolled-vocabulary-catalog%2F3fd42de2-0987-4144-9633-92e9fede0da0%2Fdataset%2Ff97beaaa-1dce-4a06-b684-d4d935e6e303> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile :Concept;
-    dsv:controlledVocabulary <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0/dataset/f97beaaa-1dce-4a06-b684-d4d935e6e303>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<https://w3id.org/dsv-dap/cv#Concept/controlled-vocabulary-assignment/vocabulary/https%3A%2F%2Fw3id.org%2Fdsv-dap%2Fcv%2Fcontrolled-vocabulary-catalog%2F3fd42de2-0987-4144-9633-92e9fede0da0%2Fdataset%2Ff97beaaa-1dce-4a06-b684-d4d935e6e303> a dsv-cv:Assignment;
+    dsv-cv:classProfile :Concept;
+    dsv-cv:controlledVocabulary <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0/dataset/f97beaaa-1dce-4a06-b684-d4d935e6e303>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 :ControlledVocabulariesCatalog dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     skos:prefLabel "Catalog of Controlled Vocabularies"@en;
@@ -165,63 +167,79 @@
 ];
     a dsv:ClassProfile;
     dsv:classRole role:supportive.
+:ApplicationProfile dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    a dsv:TermProfile;
+    dsv:reusesPropertyValue [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:label;
+  dsv:reusedAsProperty skos:prefLabel;
+  dsv:reusedFromResource dsv:ApplicationProfile
+], [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:comment;
+  dsv:reusedAsProperty skos:definition;
+  dsv:reusedFromResource dsv:ApplicationProfile
+];
+    a dsv:ClassProfile;
+    dsv:class dsv:ApplicationProfile;
+    dsv:classRole role:main.
 :Assignment.classProfile dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:reusesPropertyValue [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#classProfile>
+  dsv:reusedFromResource dsv-cv:classProfile
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#classProfile>
+  dsv:reusedFromResource dsv-cv:classProfile
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#classProfile>;
+    dsv:property dsv-cv:classProfile;
     dsv:domain :Assignment;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :ClassProfile.
-:Assignment.controlledvocabulary dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    dsv:range :ClassProfile.
+:Assignment.controlledVocabulary dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:reusesPropertyValue [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#controlledvocabulary>
+  dsv:reusedFromResource dsv-cv:controlledVocabulary
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#controlledvocabulary>
+  dsv:reusedFromResource dsv-cv:controlledVocabulary
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#controlledvocabulary>;
+    dsv:property dsv-cv:controlledVocabulary;
     dsv:domain :Assignment;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :ControlledVocabulary.
+    dsv:range :ControlledVocabulary.
 :Assignment.usageExpectation dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:reusesPropertyValue [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#usageExpectation>
+  dsv:reusedFromResource dsv-cv:usageExpectation
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#usageExpectation>
+  dsv:reusedFromResource dsv-cv:usageExpectation
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#usageExpectation>;
+    dsv:property dsv-cv:usageExpectation;
     dsv:domain :Assignment;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :Concept.
+    dsv:range :Concept.
 :ControlledVocabulariesCatalog.containsControlledVocabulary dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     skos:prefLabel "قائمة بيانات"@ar, "データセット"@ja, "conjunto de datos"@es, "contains controlled vocabulary"@en, "dataset"@it, "datová sada"@cs, "jeu de données"@fr, "σύνολο δεδομένων"@el, "datasæt"@da;
@@ -236,7 +254,7 @@
     dsv:domain :ControlledVocabulariesCatalog;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :ControlledVocabulary.
+    dsv:range :ControlledVocabulary.
 :ControlledVocabulary.references dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     skos:prefLabel "references"@en;
@@ -251,7 +269,7 @@
     dsv:domain :ControlledVocabulary;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :ConceptScheme.
+    dsv:range :ConceptScheme.
 :ControlledVocabulary.conformsTo dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource.conformsTo>;
@@ -275,7 +293,7 @@
     dsv:domain :ControlledVocabulary;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :Standard.
+    dsv:range :Standard.
 :ControlledVocabulary.landingPage dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource.landingPage>;
@@ -299,7 +317,7 @@
     dsv:domain :ControlledVocabulary;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :Document.
+    dsv:range :Document.
 :ControlledVocabulary.distribution dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#Dataset.distribution>;
@@ -323,7 +341,7 @@
     dsv:domain :ControlledVocabulary;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :Distribution.
+    dsv:range :Distribution.
 :Distribution.accessUrl dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#Distribution.accessUrl>;
@@ -347,7 +365,7 @@
     dsv:domain :Distribution;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :rdfs-Resource.
+    dsv:range :rdfs-Resource.
 :Distribution.downloadUrl dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#Distribution.downloadUrl>;
@@ -371,7 +389,7 @@
     dsv:domain :Distribution;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :rdfs-Resource.
+    dsv:range :rdfs-Resource.
 :Assignment.replaces dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource.replaces>;
@@ -395,7 +413,25 @@
     dsv:domain :Assignment;
     dsv:requirementLevel requirement:optional;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange :Assignment.
+    dsv:range :Assignment.
+:ApplicationProfile.controlledVocabularies dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    a dsv:TermProfile;
+    dsv:reusesPropertyValue [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:label;
+  dsv:reusedAsProperty skos:prefLabel;
+  dsv:reusedFromResource dsv-cv:controlledVocabularies
+], [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty skos:definition;
+  dsv:reusedAsProperty skos:definition;
+  dsv:reusedFromResource dsv-cv:controlledVocabularies
+];
+    dsv:property dsv-cv:controlledVocabularies;
+    dsv:domain :ApplicationProfile;
+    dsv:requirementLevel requirement:mandatory;
+    a dsv:ObjectPropertyProfile;
+    dsv:range :ControlledVocabulariesCatalog.
 :ControlledVocabulary.title dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:profileOf <https://mff-uk.github.io/specifications/dcat-dap#CatalogedResource.title>;
@@ -419,7 +455,7 @@
     dsv:domain :ControlledVocabulary;
     dsv:requirementLevel requirement:mandatory;
     a dsv:DatatypePropertyProfile;
-    dsv:datatypePropertyRange <https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text>.
+    dsv:datatype <https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text>.
 :ControlledVocabulary.pattern dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:reusesPropertyValue [
@@ -438,7 +474,7 @@
     dsv:domain :ControlledVocabulary;
     dsv:requirementLevel requirement:recommended;
     a dsv:DatatypePropertyProfile;
-    dsv:datatypePropertyRange <http://www.w3.org/2001/XMLSchema#string>.
+    dsv:datatype <http://www.w3.org/2001/XMLSchema#string>.
 
 <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0> a dcat:Catalog;
     dcat:dataset <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0/dataset/f97beaaa-1dce-4a06-b684-d4d935e6e303>.

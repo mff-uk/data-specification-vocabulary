@@ -12,6 +12,7 @@
 @prefix tree: <https://w3id.org/tree#>.
 @prefix as: <https://www.w3.org/ns/activitystreams#>.
 @prefix ds-ldes: <https://schemas.dataspecer.com/ldes#>.
+@prefix dsv-cv: <https://w3id.org/dsv/cv#>.
 
 
 <> a ldes:EventStream, tree:Collection;
@@ -41,15 +42,15 @@
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#Assignment>
+  dsv:reusedFromResource dsv-cv:Assignment
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#Assignment>
+  dsv:reusedFromResource dsv-cv:Assignment
 ];
     a dsv:ClassProfile;
-    dsv:class <https://w3id.org/dsv/cv#Assignment>;
+    dsv:class dsv-cv:Assignment;
     dsv:classRole role:main.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ClassProfile-2026-11-23T15:14:27.727Z-1>.
@@ -148,19 +149,19 @@
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#classProfile>
+  dsv:reusedFromResource dsv-cv:classProfile
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#classProfile>
+  dsv:reusedFromResource dsv-cv:classProfile
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#classProfile>;
+    dsv:property dsv-cv:classProfile;
     dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#ClassProfile>.
+    dsv:range <https://w3id.org/dsv-dap/cv#ClassProfile>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary-2026-11-23T15:14:27.727Z-6>.
 
@@ -175,19 +176,19 @@
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#controlledvocabulary>
+  dsv:reusedFromResource dsv-cv:controlledvocabulary
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#controlledvocabulary>
+  dsv:reusedFromResource dsv-cv:controlledvocabulary
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#controlledvocabulary>;
+    dsv:property dsv-cv:controlledvocabulary;
     dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Dataset>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Dataset>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Assignment.usageExpectation-2026-11-23T15:14:27.727Z-7>.
 
@@ -202,19 +203,19 @@
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#usageExpectation>
+  dsv:reusedFromResource dsv-cv:usageExpectation
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#usageExpectation>
+  dsv:reusedFromResource dsv-cv:usageExpectation
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#usageExpectation>;
+    dsv:property dsv-cv:usageExpectation;
     dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Concept>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Concept>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Concept-2026-11-23T15:16:30.837Z-8>.
 
@@ -222,8 +223,11 @@
     dct:isVersionOf <https://w3id.org/dsv-dap/cv#Concept>;
     dct:created "2026-11-23T15:16:30.837Z"^^xsd:dateTime;
     dct:issued "2026-11-23T15:16:30.837Z"^^xsd:dateTime;
-    ds-ldes:sequence 8;
-    dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    ds-ldes:sequence 8.
+
+<https://w3id.org/dsv-dap/cv#Concept/controlled-vocabulary-assignment/vocabulary/https%3A%2F%2Fw3id.org%2Fdsv-dap%2Fcv%2Fcontrolled-vocabulary-catalog%2F3fd42de2-0987-4144-9633-92e9fede0da0%2Fdataset%2Ff97beaaa-1dce-4a06-b684-d4d935e6e303-2026-11-23T15:16:30.837Z-8> dct:isVersionOf <https://w3id.org/dsv-dap/cv#Concept/controlled-vocabulary-assignment/vocabulary/https%3A%2F%2Fw3id.org%2Fdsv-dap%2Fcv%2Fcontrolled-vocabulary-catalog%2F3fd42de2-0987-4144-9633-92e9fede0da0%2Fdataset%2Ff97beaaa-1dce-4a06-b684-d4d935e6e303>.
+
+<https://w3id.org/dsv-dap/cv#Concept-2026-11-23T15:16:30.837Z-8> dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     skos:prefLabel "Usage Expectation"@en;
     skos:definition "Usage Expectation on the assigned Controlled Vocabulary."@en;
@@ -231,10 +235,10 @@
     dsv:class skos:Concept;
     dsv:classRole role:main.
 
-<https://w3id.org/dsv-dap/cv#Concept/controlled-vocabulary-assignment/vocabulary/f97beaaa-1dce-4a06-b684-d4d935e6e303> a dsv:ControlledVocabularyAssignment;
-    dsv:classProfile <https://w3id.org/dsv-dap/cv#Concept-2026-11-23T15:16:30.837Z-8>;
-    dsv:controlledVocabulary <f97beaaa-1dce-4a06-b684-d4d935e6e303>;
-    dsv:usageExpectation <https://w3id.org/dsv/usage-expectation#must>.
+<https://w3id.org/dsv-dap/cv#Concept/controlled-vocabulary-assignment/vocabulary/https%3A%2F%2Fw3id.org%2Fdsv-dap%2Fcv%2Fcontrolled-vocabulary-catalog%2F3fd42de2-0987-4144-9633-92e9fede0da0%2Fdataset%2Ff97beaaa-1dce-4a06-b684-d4d935e6e303-2026-11-23T15:16:30.837Z-8> a dsv-cv:Assignment;
+    dsv-cv:classProfile <https://w3id.org/dsv-dap/cv#Concept-2026-11-23T15:16:30.837Z-8>;
+    dsv-cv:controlledVocabulary <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0/dataset/f97beaaa-1dce-4a06-b684-d4d935e6e303>;
+    dsv-cv:usageExpectation <https://w3id.org/dsv/cv/usage-expectation#must>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulariesCatalog-2026-11-23T15:20:20.340Z-9>.
 
@@ -272,7 +276,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulariesCatalog>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Dataset>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Dataset>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ConceptScheme-2026-11-23T15:21:37.928Z-11>.
 
@@ -335,19 +339,19 @@
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:label;
   dsv:reusedAsProperty skos:prefLabel;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#controlledvocabulary>
+  dsv:reusedFromResource dsv-cv:controlledvocabulary
 ], [
   a dsv:PropertyValueReuse;
   dsv:reusedProperty rdfs:comment;
   dsv:reusedAsProperty skos:definition;
-  dsv:reusedFromResource <https://w3id.org/dsv/cv#controlledvocabulary>
+  dsv:reusedFromResource dsv-cv:controlledvocabulary
 ];
     dsv:cardinality cardinality:11;
-    dsv:property <https://w3id.org/dsv/cv#controlledvocabulary>;
+    dsv:property dsv-cv:controlledvocabulary;
     dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
     dsv:requirementLevel requirement:mandatory;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#ControlledVocabulary>.
+    dsv:range <https://w3id.org/dsv-dap/cv#ControlledVocabulary>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulariesCatalog-2026-11-23T15:25:29.413Z-15>.
 
@@ -385,7 +389,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulariesCatalog>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#ControlledVocabulary>.
+    dsv:range <https://w3id.org/dsv-dap/cv#ControlledVocabulary>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Standard-2026-11-23T15:38:05.854Z-17>.
 
@@ -525,7 +529,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:mandatory;
     a dsv:DatatypePropertyProfile;
-    dsv:datatypePropertyRange <https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text>.
+    dsv:datatype <https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.references-2026-11-23T15:38:05.854Z-22>.
 
@@ -548,7 +552,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#ConceptScheme>.
+    dsv:range <https://w3id.org/dsv-dap/cv#ConceptScheme>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.conformsTo-2026-11-23T15:38:05.854Z-23>.
 
@@ -580,7 +584,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Standard>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Standard>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.landingPage-2026-11-23T15:38:05.854Z-24>.
 
@@ -612,7 +616,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#rdfs-Resource>.
+    dsv:range <https://w3id.org/dsv-dap/cv#rdfs-Resource>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.pattern-2026-11-23T15:38:05.854Z-25>.
 
@@ -638,7 +642,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:DatatypePropertyProfile;
-    dsv:datatypePropertyRange xsd:string.
+    dsv:datatype xsd:string.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.distribution-2026-11-23T15:38:05.854Z-26>.
 
@@ -670,7 +674,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Distribution>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Distribution>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.pattern-2026-11-23T15:38:07.390Z-27>.
 
@@ -697,7 +701,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:DatatypePropertyProfile;
-    dsv:datatypePropertyRange xsd:string.
+    dsv:datatype xsd:string.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#ControlledVocabulary.landingPage-2026-11-23T16:00:30.638Z-28>.
 
@@ -729,7 +733,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#ControlledVocabulary>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Document>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Document>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Distribution.accessUrl-2026-11-23T16:00:30.638Z-29>.
 
@@ -761,7 +765,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#Distribution>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#rdfs-Resource>.
+    dsv:range <https://w3id.org/dsv-dap/cv#rdfs-Resource>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Distribution.downloadUrl-2026-11-23T16:00:30.638Z-30>.
 
@@ -793,7 +797,7 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#Distribution>;
     dsv:requirementLevel requirement:recommended;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#rdfs-Resource>.
+    dsv:range <https://w3id.org/dsv-dap/cv#rdfs-Resource>.
 
 <> tree:member <https://w3id.org/dsv-dap/cv#Assignment.replaces-2026-11-23T16:00:30.638Z-31>.
 
@@ -825,4 +829,116 @@
     dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
     dsv:requirementLevel requirement:optional;
     a dsv:ObjectPropertyProfile;
-    dsv:objectPropertyRange <https://w3id.org/dsv-dap/cv#Assignment>.
+    dsv:range <https://w3id.org/dsv-dap/cv#Assignment>.
+
+<> tree:member <https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary-2026-12-28T11:41:14.388Z-32>.
+
+<https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary-2026-12-28T11:41:14.388Z-32> a as:Update;
+    dct:isVersionOf <https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary>;
+    dct:created "2026-12-28T11:41:14.388Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:41:14.388Z"^^xsd:dateTime;
+    ds-ldes:sequence 32;
+    dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    a dsv:TermProfile;
+    dsv:reusesPropertyValue [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty skos:prefLabel;
+  dsv:reusedAsProperty skos:prefLabel;
+  dsv:reusedFromResource dsv-cv:controlledvocabulary
+], [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty skos:definition;
+  dsv:reusedAsProperty skos:definition;
+  dsv:reusedFromResource dsv-cv:controlledvocabulary
+];
+    dsv:cardinality cardinality:11;
+    dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
+    dsv:requirementLevel requirement:mandatory;
+    a dsv:ObjectPropertyProfile;
+    dsv:range <https://w3id.org/dsv-dap/cv#ControlledVocabulary>.
+
+<> tree:member <https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary-2026-12-28T11:41:55.002Z-33>.
+
+<https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary-2026-12-28T11:41:55.002Z-33> a as:Delete;
+    dct:isVersionOf <https://w3id.org/dsv-dap/cv#Assignment.controlledvocabulary>;
+    dct:created "2026-12-28T11:41:55.002Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:41:55.002Z"^^xsd:dateTime;
+    ds-ldes:sequence 33;
+    dct:isReplacedBy <https://w3id.org/dsv-dap/cv#Assignment.controlledVocabulary>.
+
+<> tree:member <https://w3id.org/dsv-dap/cv#Assignment.controlledVocabulary-2026-12-28T11:41:55.002Z-34>.
+
+<https://w3id.org/dsv-dap/cv#Assignment.controlledVocabulary-2026-12-28T11:41:55.002Z-34> a as:Create;
+    dct:isVersionOf <https://w3id.org/dsv-dap/cv#Assignment.controlledVocabulary>;
+    dct:created "2026-12-28T11:41:55.002Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:41:55.002Z"^^xsd:dateTime;
+    ds-ldes:sequence 34;
+    dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    a dsv:TermProfile;
+    dsv:reusesPropertyValue [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:label;
+  dsv:reusedAsProperty skos:prefLabel;
+  dsv:reusedFromResource dsv-cv:controlledVocabulary
+], [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:comment;
+  dsv:reusedAsProperty skos:definition;
+  dsv:reusedFromResource dsv-cv:controlledVocabulary
+];
+    dsv:cardinality cardinality:11;
+    dsv:property dsv-cv:controlledVocabulary;
+    dsv:domain <https://w3id.org/dsv-dap/cv#Assignment>;
+    dsv:requirementLevel requirement:mandatory;
+    a dsv:ObjectPropertyProfile;
+    dsv:range <https://w3id.org/dsv-dap/cv#ControlledVocabulary>.
+
+<> tree:member <https://w3id.org/dsv-dap/cv#ApplicationProfile-2026-12-28T11:44:12.158Z-35>.
+
+<https://w3id.org/dsv-dap/cv#ApplicationProfile-2026-12-28T11:44:12.158Z-35> a as:Create;
+    dct:isVersionOf <https://w3id.org/dsv-dap/cv#ApplicationProfile>;
+    dct:created "2026-12-28T11:44:12.158Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:44:12.158Z"^^xsd:dateTime;
+    ds-ldes:sequence 35;
+    dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    a dsv:TermProfile;
+    dsv:reusesPropertyValue [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:label;
+  dsv:reusedAsProperty skos:prefLabel;
+  dsv:reusedFromResource dsv:ApplicationProfile
+], [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:comment;
+  dsv:reusedAsProperty skos:definition;
+  dsv:reusedFromResource dsv:ApplicationProfile
+];
+    a dsv:ClassProfile;
+    dsv:class dsv:ApplicationProfile;
+    dsv:classRole role:main.
+
+<> tree:member <https://w3id.org/dsv-dap/cv#ApplicationProfile.controlledVocabularies-2026-12-28T11:44:12.158Z-36>.
+
+<https://w3id.org/dsv-dap/cv#ApplicationProfile.controlledVocabularies-2026-12-28T11:44:12.158Z-36> a as:Create;
+    dct:isVersionOf <https://w3id.org/dsv-dap/cv#ApplicationProfile.controlledVocabularies>;
+    dct:created "2026-12-28T11:44:12.158Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:44:12.158Z"^^xsd:dateTime;
+    ds-ldes:sequence 36;
+    dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
+    a dsv:TermProfile;
+    dsv:reusesPropertyValue [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty rdfs:label;
+  dsv:reusedAsProperty skos:prefLabel;
+  dsv:reusedFromResource dsv-cv:controlledVocabularies
+], [
+  a dsv:PropertyValueReuse;
+  dsv:reusedProperty skos:definition;
+  dsv:reusedAsProperty skos:definition;
+  dsv:reusedFromResource dsv-cv:controlledVocabularies
+];
+    dsv:property dsv-cv:controlledVocabularies;
+    dsv:domain <https://w3id.org/dsv-dap/cv#ApplicationProfile>;
+    dsv:requirementLevel requirement:mandatory;
+    a dsv:ObjectPropertyProfile;
+    dsv:range <https://w3id.org/dsv-dap/cv#ControlledVocabulariesCatalog>.

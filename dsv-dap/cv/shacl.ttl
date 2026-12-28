@@ -4,7 +4,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#>.
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
 
-<https://w3id.org/dsv-dap/cv#> rdfs:member <https://w3id.org/dsv-dap/cv#cv:AssignmentShape>, <https://w3id.org/dsv-dap/cv#dsv:ClassProfileShape>, <https://w3id.org/dsv-dap/cv#dcat:DatasetShape>, <https://w3id.org/dsv-dap/cv#skos:ConceptSchemeShape>, <https://w3id.org/dsv-dap/cv#skos:ConceptShape>, <https://w3id.org/dsv-dap/cv#skos:ConceptShape/cv-19afbf51>, <https://w3id.org/dsv-dap/cv#dcat:CatalogShape>, <https://w3id.org/dsv-dap/cv#dcterms:StandardShape>, <https://w3id.org/dsv-dap/cv#foaf:DocumentShape>, <https://w3id.org/dsv-dap/cv#dcat:DistributionShape>, <https://w3id.org/dsv-dap/cv#rdfs:ResourceShape>.
+<https://w3id.org/dsv-dap/cv#> rdfs:member <https://w3id.org/dsv-dap/cv#cv:AssignmentShape>, <https://w3id.org/dsv-dap/cv#dsv:ClassProfileShape>, <https://w3id.org/dsv-dap/cv#dcat:DatasetShape>, <https://w3id.org/dsv-dap/cv#skos:ConceptSchemeShape>, <https://w3id.org/dsv-dap/cv#skos:ConceptShape>, <https://w3id.org/dsv-dap/cv#skos:ConceptShape/cv-19afbf51>, <https://w3id.org/dsv-dap/cv#dcat:CatalogShape>, <https://w3id.org/dsv-dap/cv#dcterms:StandardShape>, <https://w3id.org/dsv-dap/cv#foaf:DocumentShape>, <https://w3id.org/dsv-dap/cv#dcat:DistributionShape>, <https://w3id.org/dsv-dap/cv#rdfs:ResourceShape>, <https://w3id.org/dsv-dap/cv#dsv:ApplicationProfileShape>.
 
 <https://w3id.org/dsv-dap/cv#cv:AssignmentShape> a sh:NodeShape;
     rdfs:seeAlso <https://w3id.org/dsv-dap/cv#Assignment>;
@@ -12,7 +12,7 @@
     sh:targetClass <https://w3id.org/dsv/cv#Assignment>.
 
 <https://w3id.org/dsv-dap/cv#cv:AssignmentShape/-32424682> a sh:PropertyShape;
-    sh:name "Class Profile"@en;
+    sh:name "class profile"@en;
     sh:nodeKind sh:BlankNodeOrIRI;
     sh:path <https://w3id.org/dsv/cv#classProfile>;
     sh:maxCount 1;
@@ -21,18 +21,18 @@
 
 <https://w3id.org/dsv-dap/cv#cv:AssignmentShape> sh:property <https://w3id.org/dsv-dap/cv#cv:AssignmentShape/-32424682>.
 
-<https://w3id.org/dsv-dap/cv#cv:AssignmentShape/-4d028762> a sh:PropertyShape;
-    sh:name "controlledVocabulary"@en;
+<https://w3id.org/dsv-dap/cv#cv:AssignmentShape/55704cbe> a sh:PropertyShape;
+    sh:name "controlled vocabulary"@en;
     sh:nodeKind sh:BlankNodeOrIRI;
-    sh:path <https://w3id.org/dsv/cv#controlledvocabulary>;
+    sh:path <https://w3id.org/dsv/cv#controlledVocabulary>;
     sh:maxCount 1;
     sh:minCount 1;
     sh:class <http://www.w3.org/ns/dcat#Dataset>.
 
-<https://w3id.org/dsv-dap/cv#cv:AssignmentShape> sh:property <https://w3id.org/dsv-dap/cv#cv:AssignmentShape/-4d028762>.
+<https://w3id.org/dsv-dap/cv#cv:AssignmentShape> sh:property <https://w3id.org/dsv-dap/cv#cv:AssignmentShape/55704cbe>.
 
 <https://w3id.org/dsv-dap/cv#cv:AssignmentShape/-22531ad5> a sh:PropertyShape;
-    sh:name "Usage Expectation"@en;
+    sh:name "usage expectation"@en;
     sh:nodeKind sh:BlankNodeOrIRI;
     sh:path <https://w3id.org/dsv/cv#usageExpectation>;
     sh:maxCount 1;
@@ -179,4 +179,17 @@
     rdfs:seeAlso <https://w3id.org/dsv-dap/cv#rdfs-Resource>;
     sh:closed false;
     sh:targetClass rdfs:Resource.
+
+<https://w3id.org/dsv-dap/cv#dsv:ApplicationProfileShape> a sh:NodeShape;
+    rdfs:seeAlso <https://w3id.org/dsv-dap/cv#ApplicationProfile>;
+    sh:closed false;
+    sh:targetClass <https://w3id.org/dsv#ApplicationProfile>.
+
+<https://w3id.org/dsv-dap/cv#dsv:ApplicationProfileShape/44e37bd1> a sh:PropertyShape;
+    sh:name "controlled vocabularies"@en;
+    sh:nodeKind sh:BlankNodeOrIRI;
+    sh:path <https://w3id.org/dsv/cv#controlledVocabularies>;
+    sh:class <http://www.w3.org/ns/dcat#Catalog>.
+
+<https://w3id.org/dsv-dap/cv#dsv:ApplicationProfileShape> sh:property <https://w3id.org/dsv-dap/cv#dsv:ApplicationProfileShape/44e37bd1>.
 
