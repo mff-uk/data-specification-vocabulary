@@ -196,11 +196,7 @@
       }
     }
     </script>
-    <script
-      src="https://www.w3.org/Tools/respec/respec-w3c"
-      class="remove"
-      defer
-    ></script>
+    <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer></script>
     <script class="remove">
     // All config options at https://respec.org/docs/
     var respecConfig = {
@@ -239,7 +235,6 @@
                 date: "2024"
             }
         },};</script>
-    
     <style>
       .figure img, .sidefigure img, figure img, .figure object, .sidefigure object, figure object, img, .img {
         max-width: 100%;
@@ -263,9 +258,27 @@
         padding: 3px 10px;
       }
     
-      /* An IRI has no spaces to break at, so it may wrap anywhere instead of widening the table. */
+      /* The concept scheme IRI is on its own line under the name. An IRI has no spaces to break at, so it wraps anywhere. */
       table.def.cv-list .cv-iri {
+        display: block;
         overflow-wrap: anywhere;
+      }
+    
+      .cv-tag {
+        display: inline-block;
+        margin-left: 0.5em;
+        padding: 0 0.6em;
+        border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+        border-radius: 1em;
+        background: color-mix(in srgb, currentColor 8%, transparent);
+        font-size: 0.75em;
+        white-space: nowrap;
+      }
+    
+      /* Columns with a short content are as narrow as the content. */
+      table.def.cv-list .cv-narrow {
+        width: 1%;
+        white-space: nowrap;
       }
     
       /* ReSpec shows the header row of a definition table as an italic body row, so it is marked out as a header. */
@@ -276,10 +289,6 @@
         border-bottom: 2px solid color-mix(in srgb, currentColor 35%, transparent);
       }
     
-      table.def.cv-list .cv-center {
-        text-align: center;
-      }
-    
       a.cv-link + a.cv-link {
         margin-left: 0.5em;
       }
@@ -287,164 +296,173 @@
       .cv-icon {
         vertical-align: -0.2em;
       }
-    </style>  </head>
+    </style>
+  </head>
   <body>
     <p class="copyright"></p>
     <section id="abstract">
-      <p>
-        This file documents <strong>Data Specification Vocabulary - Controlled Vocabularies</strong>.
-      </p>
+      <p> This file documents <strong>Data Specification Vocabulary - Controlled Vocabularies</strong>. </p>
     </section>
-
     <section>
       <h2>Overview</h2>
-
-        <figure>
-          <img src="./8efebab9-38ef-4571-ac39-d5d714f17363.svg" alt="Main view" />
-          <figcaption><a href="./8efebab9-38ef-4571-ac39-d5d714f17363.svg">Main view</a></figcaption>
-        </figure>
+      <figure>
+        <img src="./8efebab9-38ef-4571-ac39-d5d714f17363.svg" alt="Main view" />
+        <figcaption><a href="./8efebab9-38ef-4571-ac39-d5d714f17363.svg">Main view</a></figcaption>
+      </figure>
     </section>
-
-      <section>
-        <h2>Classes</h2>
-
-            <section id="Assignment">
-              <h4>Assignment</h4>
-            
-              <table class="def">
-                <tr>
-                  <td>IRI</td>
-                  <td><a href="https://w3id.org/dsv/cv#Assignment">https://w3id.org/dsv/cv#Assignment</a></td>
-                </tr>
-                <tr>
-                  <td>Label</td>
-                  <td>Assignment</td>
-                </tr>
-                <tr>
-                  <td>Definition</td>
-                  <td>Assignment of a Controlled Vocabulary to a Class Profile.</td>
-                </tr>
-                
-              </table>
-            
-                <p><strong>Properties</strong></p>
-                <p>For this class the following properties are defined: <a href="#classProfile">Class Profile</a>, <a href="#controlledvocabulary">controlledVocabulary</a>, <a href="#usageExpectation">Usage Expectation</a>.</p>
-            </section>
+    <section>
+      <h2>Classes</h2>
+      <section id="Assignment">
+        <h4>Assignment</h4>
+        <table class="def">
+          <tr>
+            <td>IRI</td>
+            <td><a href="https://w3id.org/dsv/cv#Assignment">https://w3id.org/dsv/cv#Assignment</a></td>
+          </tr>
+          <tr>
+            <td>Label</td>
+            <td>Assignment</td>
+          </tr>
+          <tr>
+            <td>Definition</td>
+            <td>Assignment of a Controlled Vocabulary to a Class Profile.</td>
+          </tr>
+        </table>
+        <p><strong>Properties</strong></p>
+        <p>For this class the following properties are defined: <a href="#classProfile">class profile</a>, <a href="#controlledVocabulary">controlled vocabulary</a>, <a href="#usageExpectation">usage expectation</a>.</p>
       </section>
-
-      <section>
-        <h2>Properties</h2>
-            <section id="classProfile">
-              <h4>Class Profile</h4>
-            
-              <table class="def">
-                <tr>
-                  <td>IRI</td>
-                  <td><a href="https://w3id.org/dsv/cv#classProfile">https://w3id.org/dsv/cv#classProfile</a></td>
-                </tr>
-                <tr>
-                  <td>Label</td>
-                  <td>Class Profile</td>
-                </tr>
-                <tr>
-                  <td>Definition</td>
-                  <td>The Class Profile to which a Controlled Vocabulary is assigned.</td>
-                </tr>
-                <tr>
-                  <td>Domain</td>
-                  <td>
-                    <a href="#Assignment">Assignment</a> 
-                  </td>
-                </tr>
-                <tr>
-                  <td>Range</td>
-                  <td>
-                    <a href="https://w3id.org/dsv#ClassProfile">Class Profile</a> 
-                  </td>
-                  
-                  </tr>
-              </table>
-            
-            </section>
-            <section id="controlledvocabulary">
-              <h4>controlledVocabulary</h4>
-            
-              <table class="def">
-                <tr>
-                  <td>IRI</td>
-                  <td><a href="https://w3id.org/dsv/cv#controlledvocabulary">https://w3id.org/dsv/cv#controlledvocabulary</a></td>
-                </tr>
-                <tr>
-                  <td>Label</td>
-                  <td>controlledVocabulary</td>
-                </tr>
-                <tr>
-                  <td>Definition</td>
-                  <td>The assigned Controlled Vocabulary.</td>
-                </tr>
-                <tr>
-                  <td>Domain</td>
-                  <td>
-                    <a href="#Assignment">Assignment</a> 
-                  </td>
-                </tr>
-                <tr>
-                  <td>Range</td>
-                  <td>
-                    <a href="http://www.w3.org/ns/dcat#Dataset">Dataset</a> 
-                  </td>
-                  
-                  </tr>
-              </table>
-            
-            </section>
-            <section id="usageExpectation">
-              <h4>Usage Expectation</h4>
-            
-              <table class="def">
-                <tr>
-                  <td>IRI</td>
-                  <td><a href="https://w3id.org/dsv/cv#usageExpectation">https://w3id.org/dsv/cv#usageExpectation</a></td>
-                </tr>
-                <tr>
-                  <td>Label</td>
-                  <td>Usage Expectation</td>
-                </tr>
-                <tr>
-                  <td>Definition</td>
-                  <td>Usage Expectation on the assigned Controlled Vocabulary.</td>
-                </tr>
-                <tr>
-                  <td>Domain</td>
-                  <td>
-                    <a href="#Assignment">Assignment</a> 
-                  </td>
-                </tr>
-                <tr>
-                  <td>Range</td>
-                  <td>
-                    <a href="http://www.w3.org/2004/02/skos/core#Concept">Concept</a> 
-                  </td>
-                  
-                  </tr>
-              </table>
-            
-            </section>
+    </section>
+    <section>
+      <h2>Properties</h2>
+      <section id="classProfile">
+        <h4>class profile</h4>
+        <table class="def">
+          <tr>
+            <td>IRI</td>
+            <td><a href="https://w3id.org/dsv/cv#classProfile">https://w3id.org/dsv/cv#classProfile</a></td>
+          </tr>
+          <tr>
+            <td>Label</td>
+            <td>class profile</td>
+          </tr>
+          <tr>
+            <td>Definition</td>
+            <td>The Class Profile to which a Controlled Vocabulary is assigned.</td>
+          </tr>
+          <tr>
+            <td>Domain</td>
+            <td>
+              <a href="#Assignment">Assignment</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>
+              <a href="https://w3id.org/dsv#ClassProfile">Class Profile</a>
+            </td>
+          </tr>
+        </table>
       </section>
-
+      <section id="controlledVocabularies">
+        <h4>controlled vocabularies</h4>
+        <table class="def">
+          <tr>
+            <td>IRI</td>
+            <td><a href="https://w3id.org/dsv/cv#controlledVocabularies">https://w3id.org/dsv/cv#controlledVocabularies</a></td>
+          </tr>
+          <tr>
+            <td>Label</td>
+            <td>controlled vocabularies</td>
+          </tr>
+          <tr>
+            <td>Domain</td>
+            <td>
+              <a href="https://w3id.org/dsv#ApplicationProfile">Application Profile</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>
+              <a href="http://www.w3.org/ns/dcat#Catalog">Catalog</a>
+            </td>
+          </tr>
+        </table>
+      </section>
+      <section id="controlledVocabulary">
+        <h4>controlled vocabulary</h4>
+        <table class="def">
+          <tr>
+            <td>IRI</td>
+            <td><a href="https://w3id.org/dsv/cv#controlledVocabulary">https://w3id.org/dsv/cv#controlledVocabulary</a></td>
+          </tr>
+          <tr>
+            <td>Label</td>
+            <td>controlled vocabulary</td>
+          </tr>
+          <tr>
+            <td>Definition</td>
+            <td>The assigned Controlled Vocabulary.</td>
+          </tr>
+          <tr>
+            <td>Domain</td>
+            <td>
+              <a href="#Assignment">Assignment</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>
+              <a href="http://www.w3.org/ns/dcat#Dataset">Dataset</a>
+            </td>
+          </tr>
+        </table>
+      </section>
+      <section id="usageExpectation">
+        <h4>usage expectation</h4>
+        <table class="def">
+          <tr>
+            <td>IRI</td>
+            <td><a href="https://w3id.org/dsv/cv#usageExpectation">https://w3id.org/dsv/cv#usageExpectation</a></td>
+          </tr>
+          <tr>
+            <td>Label</td>
+            <td>usage expectation</td>
+          </tr>
+          <tr>
+            <td>Definition</td>
+            <td>Usage Expectation on the assigned Controlled Vocabulary.</td>
+          </tr>
+          <tr>
+            <td>Domain</td>
+            <td>
+              <a href="#Assignment">Assignment</a>
+            </td>
+          </tr>
+          <tr>
+            <td>Range</td>
+            <td>
+              <a href="http://www.w3.org/2004/02/skos/core#Concept">Concept</a>
+            </td>
+          </tr>
+        </table>
+      </section>
+    </section>
     <section>
       <h2>Used prefixes</h2>
       <table id="table-namespaces" class="simple">
-        <thead><tr><th>Prefix</th><th>Namespace IRI</th></tr></thead>
+        <thead>
+          <tr>
+            <th>Prefix</th>
+            <th>Namespace IRI</th>
+          </tr>
+        </thead>
         <tbody>
         </tbody>
       </table>
     </section>
-
     <section id="attachments">
       <h2>Attachments</h2>
-    
-        <p>This specification includes the following attachments.</p>
+      <p>This specification includes the following attachments.</p>
       <table class="def">
         <thead>
           <tr>
@@ -453,16 +471,20 @@
           </tr>
         </thead>
         <tbody>
-            <tr>
-              <td>Vocabulary</td>
-              <td><a href="./model.owl.ttl">./model.owl.ttl</a></td>
-            </tr>
-            <tr>
-              <td>List of changes in LDES format</td>
-              <td><a href="./model.owl.ldes.ttl">./model.owl.ldes.ttl</a></td>
-            </tr>
-            <tr><td>Documentation</td><td><a href="">#</a></td></tr>
+          <tr>
+            <td>Vocabulary</td>
+            <td><a href="./model.owl.ttl">./model.owl.ttl</a></td>
+          </tr>
+          <tr>
+            <td>List of changes in LDES format</td>
+            <td><a href="./model.owl.ldes.ttl">./model.owl.ldes.ttl</a></td>
+          </tr>
+          <tr>
+            <td>Documentation</td>
+            <td><a href="">#</a></td>
+          </tr>
         </tbody>
       </table>
-    </section>  </body>
+    </section>
+  </body>
 </html>

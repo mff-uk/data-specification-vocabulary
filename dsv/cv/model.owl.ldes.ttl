@@ -78,3 +78,67 @@
     rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
     rdfs:domain <https://w3id.org/dsv/cv#Assignment>;
     rdfs:range <http://www.w3.org/ns/dcat#Dataset>.
+
+<> tree:member <https://w3id.org/dsv/cv#classProfile-2026-12-28T11:34:56.718Z-4>.
+
+<https://w3id.org/dsv/cv#classProfile-2026-12-28T11:34:56.718Z-4> a as:Update;
+    dct:isVersionOf <https://w3id.org/dsv/cv#classProfile>;
+    dct:created "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    ds-ldes:sequence 4;
+    a rdf:Property, owl:ObjectProperty;
+    rdfs:label "class profile"@en;
+    rdfs:comment "The Class Profile to which a Controlled Vocabulary is assigned."@en;
+    rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
+    rdfs:domain <https://w3id.org/dsv/cv#Assignment>;
+    rdfs:range dsv:ClassProfile.
+
+<> tree:member <https://w3id.org/dsv/cv#usageExpectation-2026-12-28T11:34:56.718Z-5>.
+
+<https://w3id.org/dsv/cv#usageExpectation-2026-12-28T11:34:56.718Z-5> a as:Update;
+    dct:isVersionOf <https://w3id.org/dsv/cv#usageExpectation>;
+    dct:created "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    ds-ldes:sequence 5;
+    a rdf:Property, owl:ObjectProperty;
+    rdfs:label "usage expectation"@en;
+    rdfs:comment "Usage Expectation on the assigned Controlled Vocabulary."@en;
+    rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
+    rdfs:domain <https://w3id.org/dsv/cv#Assignment>;
+    rdfs:range skos:Concept.
+
+<> tree:member <https://w3id.org/dsv/cv#controlledvocabulary-2026-12-28T11:34:56.718Z-6>.
+
+<https://w3id.org/dsv/cv#controlledvocabulary-2026-12-28T11:34:56.718Z-6> a as:Delete;
+    dct:isVersionOf <https://w3id.org/dsv/cv#controlledvocabulary>;
+    dct:created "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    ds-ldes:sequence 6;
+    dct:isReplacedBy <https://w3id.org/dsv/cv#controlledVocabulary>.
+
+<> tree:member <https://w3id.org/dsv/cv#controlledVocabulary-2026-12-28T11:34:56.718Z-7>.
+
+<https://w3id.org/dsv/cv#controlledVocabulary-2026-12-28T11:34:56.718Z-7> a as:Create;
+    dct:isVersionOf <https://w3id.org/dsv/cv#controlledVocabulary>;
+    dct:created "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    ds-ldes:sequence 7;
+    a rdf:Property, owl:ObjectProperty;
+    rdfs:label "controlled vocabulary"@en;
+    rdfs:comment "The assigned Controlled Vocabulary."@en;
+    rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
+    rdfs:domain <https://w3id.org/dsv/cv#Assignment>;
+    rdfs:range <http://www.w3.org/ns/dcat#Dataset>.
+
+<> tree:member <https://w3id.org/dsv/cv#controlledVocabularies-2026-12-28T11:34:56.718Z-8>.
+
+<https://w3id.org/dsv/cv#controlledVocabularies-2026-12-28T11:34:56.718Z-8> a as:Create;
+    dct:isVersionOf <https://w3id.org/dsv/cv#controlledVocabularies>;
+    dct:created "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    dct:issued "2026-12-28T11:34:56.718Z"^^xsd:dateTime;
+    ds-ldes:sequence 8;
+    a rdf:Property, owl:ObjectProperty;
+    rdfs:label "controlled vocabularies"@en;
+    rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
+    rdfs:domain dsv:ApplicationProfile;
+    rdfs:range <http://www.w3.org/ns/dcat#Catalog>.

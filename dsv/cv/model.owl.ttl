@@ -10,20 +10,25 @@
     rdfs:comment "Assignment of a Controlled Vocabulary to a Class Profile."@en;
     rdfs:isDefinedBy <https://w3id.org/dsv/cv#>.
 :usageExpectation a rdf:Property, owl:ObjectProperty;
-    rdfs:label "Usage Expectation"@en;
+    rdfs:label "usage expectation"@en;
     rdfs:comment "Usage Expectation on the assigned Controlled Vocabulary."@en;
     rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
     rdfs:domain :Assignment;
     rdfs:range <http://www.w3.org/2004/02/skos/core#Concept>.
 :classProfile a rdf:Property, owl:ObjectProperty;
-    rdfs:label "Class Profile"@en;
+    rdfs:label "class profile"@en;
     rdfs:comment "The Class Profile to which a Controlled Vocabulary is assigned."@en;
     rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
     rdfs:domain :Assignment;
     rdfs:range <https://w3id.org/dsv#ClassProfile>.
-:controlledvocabulary a rdf:Property, owl:ObjectProperty;
-    rdfs:label "controlledVocabulary"@en;
+:controlledVocabulary a rdf:Property, owl:ObjectProperty;
+    rdfs:label "controlled vocabulary"@en;
     rdfs:comment "The assigned Controlled Vocabulary."@en;
     rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
     rdfs:domain :Assignment;
     rdfs:range <http://www.w3.org/ns/dcat#Dataset>.
+:controlledVocabularies a rdf:Property, owl:ObjectProperty;
+    rdfs:label "controlled vocabularies"@en;
+    rdfs:isDefinedBy <https://w3id.org/dsv/cv#>;
+    rdfs:domain <https://w3id.org/dsv#ApplicationProfile>;
+    rdfs:range <http://www.w3.org/ns/dcat#Catalog>.
