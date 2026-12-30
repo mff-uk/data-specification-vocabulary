@@ -16,7 +16,7 @@
 
 
 <https://w3id.org/dsv-dap/cv#> a prof:Profile, dsv:ApplicationProfile;
-    dsv:controlledVocabularies <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0>.
+    dsv-cv:controlledVocabularies <https://w3id.org/dsv-dap/cv/controlled-vocabulary-catalog/3fd42de2-0987-4144-9633-92e9fede0da0>.
 :Assignment dct:isPartOf <https://w3id.org/dsv-dap/cv#>;
     a dsv:TermProfile;
     dsv:reusesPropertyValue [
